@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+
+</body>
+<script>
+  let value = prompt("Nhập số cần tìm");
+  let array = [-3,5,1,2,10];
+  let index = -1;
+  for (let i = 0; i < array.length; i++) {
+    if (value == array[i]) {
+      index = i + 1;
+    }
+  }
+  if (index > -1) {
+    alert("Tìm thấy " + value + " tại vị trí " + index);
+  } else{
+    alert("Không tìm thấy " + value + " trong dãy");
+  }
+</script>
+</html>
